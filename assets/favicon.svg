@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="12" fill="#f1ede5"/>
+  <text x="4" y="43" font-family="Helvetica Neue,Arial,sans-serif" font-size="35" font-weight="900" letter-spacing="-4" fill="#22201c">am</text>
+  <circle cx="54" cy="42" r="5" fill="#d94329"/>
+</svg>
